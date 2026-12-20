@@ -85,6 +85,7 @@ The RealityKit framework was built from the ground up specifically for augmented
 - [RealityKit on iOS, part 2 — applying collision events](https://betterprogramming.pub/realitykit-on-ios-part-2-applying-collision-events-d64b6e10421f) - Detect and Handle Collision Events in a RealityKit Scene Across Different Entities
 - [Evolution of Metal, ARKit, and RealityKit Sheet](https://github.com/ynagatomo/evolution-Metal-ARKit-RealityKit-sheet) - This sheet shows the evolution of Apple frameworks - Metal, ARKit, and RealityKit
 - [Awesome visionOS](https://github.com/stevenpaulhoward/awesome-visionos) - Awesome Apple visionOS related content
+* [visionOS.fan](https://visionos.fan/) - Weekly visionOS and Apple Vision Pro newsletter covering updates, apps, and open-source RealityKit/visionOS projects.
 ### Apple
 - [RealityKit Overview](https://developer.apple.com/augmented-reality/realitykit/) - Overview
 - [RealityKit Documentation](https://developer.apple.com/documentation/realitykit) - Simulate and render 3D content for use in your augmented reality apps
